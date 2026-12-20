@@ -1,0 +1,875 @@
+body {
+    display: flex;
+    margin: 0;
+    background-color: hsl(40, 60%, 98%);
+}
+
+aside {
+    height: 100vh;
+    width: 240px;
+    top: 0;
+    left: 0;
+    border-right: 1px solid hsl(36, 22%, 86%);
+    position: relative;
+}
+
+aside div {
+    padding-left: 1em;
+    display: flex;
+    gap: 1em;
+}
+
+.logo {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid hsl(36, 22%, 86%);
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu-icon {
+    display: none;
+}
+
+.menu-item {
+    margin: 5px 10px;
+    border-radius: 7px;
+    position: relative;
+    border: 2px solid transparent;
+
+}
+
+.menu-item a {
+    width: 18em;
+    height: 2.5em;
+    display: flex;
+    position: relative;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.menu-item a img {
+    transform: scale(1);
+}
+
+.menu-item a h3 {
+    font-size: 1rem;
+}
+
+.menu-item:focus-within {
+    border: 3px solid hsl(15, 74%, 41%);
+    border-radius: 10px;
+    background-color: white;
+}
+
+.menu-item:hover,
+.menu-item:active,
+.yourStay {
+    background-color: white;
+    cursor: pointer;
+}
+
+.menu-item a {
+    font-family: DM Sans;
+    color: hsl(33, 22%, 20%);
+    font-weight: 600;
+    text-decoration: none;
+
+}
+
+.circle {
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 0;
+    top: 50%;
+    display: flex;
+    background-color: hsl(18, 62%, 47%);
+    border-radius: 50%;
+    transform: translateY(-50%);
+    height: 15px;
+    width: 15px;
+    padding-left: 1px;
+    margin-right: 10px;
+
+}
+
+.circle p {
+    color: white;
+    transform: translateX(-5%);
+    font-size: 12px;
+
+}
+
+.weather {
+    display: flex;
+    background-color: hsl(44, 84%, 75%);
+    height: 7rem;
+    width: 14rem;
+    margin-top: 180px;
+    margin-left: 6px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+    padding-left: 1.5rem;
+    padding-top: 0px;
+
+}
+
+.weather img {
+    position: absolute;
+    transform: translate(130px, -35px);
+    width: 90px;
+}
+
+.weather .info {
+    display: flex;
+    gap: 0.1px;
+    flex-direction: column;
+    margin: 0;
+    justify-content: start;
+    align-items: start;
+    padding: 0;
+
+
+}
+
+.info :first-child {
+    word-spacing: 5px;
+}
+
+.info p {
+    font-family: DM Sans;
+    color: hsl(32, 20%, 29%);
+    font-size: 12px;
+
+}
+
+.info span {
+    font-family: Fraunces;
+    font-size: 30px;
+}
+
+.footer {
+    bottom: 0;
+    color: hsl(33, 17%, 41%);
+    padding: 0.5rem 0.2rem;
+    text-transform: uppercase;
+    position: absolute;
+    border-top: 1.5px dashed hsl(36, 22%, 86%);
+    font-size: 0.7rem;
+    margin: 0.5rem 0.1rem;
+}
+
+.close-btn {
+    display: none;
+}
+
+main {
+    margin-top: 0.5rem;
+    margin-left: 3rem;
+    margin-right: 3rem;
+}
+
+.header p {
+    color: hsl(33, 17%, 41%);
+    text-transform: uppercase;
+    font-family: DM Sans;
+    font-size: 0.7rem;
+    letter-spacing: 0.1rem;
+}
+
+.header h1 {
+    font-family: Fraunces;
+    font-weight: 500;
+    white-space: nowrap;
+
+}
+
+.header span {
+    color: hsl(15, 74%, 41%);
+    font-style: italic;
+    font-weight: 600;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: nowrap;
+}
+
+.header {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+nav {
+    margin-left: 33rem;
+    width: 40%;
+    display: inline-flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav div {
+    font-family: DM Sans;
+    font-weight: 600;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav .Print_receipt {
+    align-content: center;
+    width: 10rem;
+    height: 3rem;
+    border-style: solid;
+    border-width: 0.1rem;
+    border-color: hsl(36, 22%, 86%);
+    border-radius: 2rem;
+    background-color: hsl(30, 24%, 93%);
+
+}
+
+nav a {
+    text-decoration: none;
+}
+
+.Print {
+    color: hsl(33, 15%, 15%);
+    font-family: DM Sans;
+}
+
+.Add {
+    color: hsl(35, 60%, 96%);
+    font-family: DM Sans;
+}
+
+nav .Add_calender {
+    align-content: center;
+    width: 12rem;
+    height: 3rem;
+    border-radius: 2rem;
+    background-color: hsl(33, 22%, 20%);
+}
+
+nav div:focus-within {
+    border: 3px solid hsl(15, 74%, 41%);
+    border-radius: 2rem;
+}
+
+.receipt_card {
+    margin: 3rem 3rem;
+    margin-right: 2rem;
+    width: 21rem;
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 1.5rem;
+
+    transform: translateX(8rem) rotate(-5deg);
+    transform-origin: bottom left;
+    box-shadow: 1px 4px 15px 5px hsla(33, 17%, 41%, 0.24);
+
+}
+
+.receipt_card .receipt_header {
+    text-transform: uppercase;
+    color: hsl(33, 17%, 41%);
+    font-size: 0.6rem;
+    font-family: DM Sans;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1.4rem 1.3rem;
+    border-bottom: 2px dotted hsl(36, 22%, 86%);
+}
+
+.receipt_name {
+    color: black;
+    text-transform: none;
+    font-size: 1.1rem;
+    margin-top: 7px;
+}
+
+.receipt_info {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: end;
+}
+
+.dates_container {
+    margin-right: 1rem;
+    margin-left: 1rem;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 2px dotted hsl(36, 22%, 86%);
+
+}
+
+.date_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.1rem;
+    margin-bottom: 1rem;
+}
+
+.date_label {
+    font-size: 0.6rem;
+    font-family: DM Sans;
+    text-transform: uppercase;
+    color: hsl(33, 17%, 41%);
+}
+
+.date_value {
+    font-size: 2rem;
+    font-family: Fraunces;
+}
+
+.date_time {
+    color: hsl(33, 22%, 20%);
+    font-family: DM Sans;
+    font-size: 0.8rem;
+}
+
+.bill_details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin: 0.5rem 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid hsl(33, 17%, 41%);
+}
+
+.bill_row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.total_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.1rem 1rem;
+}
+
+.total_section .total_paid {
+    font-family: DM Sans;
+    color: hsl(33, 17%, 41%);
+    text-transform: uppercase;
+    word-spacing: 0.5rem;
+    letter-spacing: 0.1rem;
+    font-size: 0.8rem;
+}
+
+.total_section .total_price {
+    font-size: 1.5rem;
+    font-family: Fraunces;
+}
+
+.receipt_footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 1rem;
+}
+
+.receipt_footer .footer_text {
+    font-family: DM Sans;
+    color: hsl(33, 17%, 41%);
+    text-transform: uppercase;
+    word-spacing: 0.3rem;
+    font-size: 0.7rem;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 1px;
+}
+
+.welcome_card {
+    width: 20rem;
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(18, 62%, 47%);
+    border-radius: 1.5rem;
+    transform: translateX(-10rem) rotate(5deg);
+    transform-origin: bottom right;
+    box-shadow: 1px 4px 15px 5px hsla(33, 17%, 41%, 0.24);
+    padding: 0.6rem 1.3rem;
+    margin-left: 3rem;
+    margin-bottom: 3rem;
+}
+
+.welcome_header {
+    border-top: 2px dotted hsla(38, 22%, 86%, 0.218);
+    text-transform: uppercase;
+    color: hsl(41, 100%, 93%);
+    font-size: 0.6rem;
+    font-family: DM Sans;
+    word-spacing: 0.3rem;
+    padding-top: 0.7rem;
+    margin-bottom: 0;
+}
+
+.welcome_img {
+    margin-left: 17rem;
+    margin-bottom: 0;
+}
+
+.welcome_title {
+    font-family: Fraunces;
+    font-style: italic;
+    line-height: 2.2rem;
+}
+
+.welcome_title p {
+    font-size: 1.1rem;
+    color: hsl(44, 84%, 75%);
+}
+
+.welcome_title p span {
+    color: hsl(0, 0%, 100%);
+    font-size: 2rem;
+}
+
+.welcome_info pre {
+    color: hsl(36, 22%, 86%);
+    font-size: 0.8rem;
+    margin-left: 1px;
+    flex-wrap: wrap;
+    margin-top: 0;
+    font-family: DM Sans;
+    margin-bottom: 3rem;
+
+}
+
+.welcome_footer span {
+    color: hsl(36, 22%, 86%);
+    font-size: 0.7rem;
+    font-family: DM Sans;
+    padding-bottom: 0;
+}
+
+.welcome_footer p {
+    font-family: Fraunces;
+    color: hsl(36, 22%, 86%);
+    font-size: 1.2rem;
+}
+
+.receipt_card,
+.welcome_card {
+    transition: transform 0.4s ease, transform-origin 0.4s ease;
+    position: relative;
+    z-index: 2;
+}
+
+/* الزوايا الجديدة عند تفعيل الضغط */
+.container.swapped .receipt_card {
+    transform-origin: bottom right;
+    transform: rotate(5deg);
+}
+
+.container.swapped .welcome_card {
+    transform-origin: bottom right;
+    transform: rotate(-5deg);
+}
+
+.main_img {
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+}
+
+.note {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    padding-right: 10rem;
+    padding-bottom: 1.5rem;
+}
+
+.note a {
+    text-transform: uppercase;
+    color: hsl(33, 17%, 41%);
+    font-family: DM Sans;
+    text-decoration: none;
+}
+
+.note img {
+    width: 0.7rem;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    gap: 5em;
+    align-items: stretch;
+    margin-bottom: 1rem;
+}
+
+.card {
+    padding: 1rem;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 1rem;
+    border: 0.2rem solid hsl(35, 60%, 96%);
+    padding-top: 0.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    justify-content: flex-start;
+}
+
+.card * {
+    margin: 0.25rem 0;
+}
+
+.card1,
+.card2,
+.card3 {
+
+    flex: 1;
+
+}
+
+.card_header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card_logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card_img {
+    background-color: hsl(15, 74%, 41%);
+    border-radius: 0.4rem;
+    width: 2rem;
+    height: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card_logo img {
+    height: 1.3rem;
+}
+
+.card_logo p {
+    color: hsl(15, 69%, 37%);
+    font-family: DM Sans;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    font-size: 0.8rem;
+}
+
+.card_number {
+    font-size: 1.5rem;
+    font-family: Fraunces;
+}
+
+.card_title {
+    font-size: 1.5rem;
+    font-family: Fraunces;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+.card_subtitle {
+    color: hsl(33, 17%, 41%);
+    font-size: 0.8rem;
+    margin-top: 0;
+}
+
+.card_details {
+    color: hsl(33, 22%, 20%);
+    font-family: DM Sans;
+    font-size: 0.9rem;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.card2 .card_img {
+    background-color: hsl(230, 49%, 56%);
+}
+
+.card2 .card_logo p {
+    color: hsl(230, 49%, 56%);
+}
+
+.card2 .card_number {
+    color: hsl(230, 49%, 56%);
+}
+
+.card2 .card_details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.network,
+.password {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 1rem;
+    background-color: hsl(30, 24%, 93%);
+    padding: 0 0.7rem;
+    border-radius: 1rem;
+    height: 2.5rem;
+    overflow: hidden;
+}
+
+.network .title,
+.password .title {
+    color: hsl(33, 17%, 41%);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-family: DM Sans;
+}
+
+.fun {
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fun .info {
+    white-space: nowrap;
+    font-size: 0.8rem;
+    margin: 1.5rem 1rem;
+    margin-right: 0rem;
+}
+
+.fun .copy p {
+    margin: 0;
+}
+
+.fun .copy p a {
+    color: hsl(33, 17%, 41%);
+    border-radius: 1rem;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 0.8rem;
+}
+
+.fun .copy {
+    background-color: hsl(30, 24%, 93%);
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: 2rem;
+    margin: 1.5rem 0;
+}
+
+.fun .copy:hover {
+    background-color: hsl(36, 22%, 86%);
+    border: 2px solid hsl(15, 74%, 41%);
+}
+
+.card3 .card_img {
+    background-color: hsl(340, 48%, 52%);
+}
+
+.card3 .card_logo p,
+.card3 .card_number {
+    color: hsl(340, 48%, 52%);
+}
+
+@media (1px<=width<376px) {
+    body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    body * {
+        margin-left: 0.2rem;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    .logo {
+        align-items: center;
+
+    }
+
+    .menu-icon {
+        display: flex;
+        margin-right: 2rem;
+        border: 0.1rem solid hsl(36, 22%, 86%);
+        height: 1.3rem;
+    }
+
+    aside .menu-item,
+    .weather,
+    .footer {
+        display: none;
+    }
+
+    aside {
+        height: auto;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header p {
+        width: auto;
+    }
+
+    header {
+        flex-wrap: wrap;
+        line-height: 0.1rem;
+        gap: 1rem;
+    }
+
+    nav {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    nav div {
+        font-family: DM Sans;
+        font-weight: 500;
+        font-size: 0.8rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        flex-direction: column-reverse;
+        margin-top: 4rem;
+    }
+
+    .welcome_card {
+        margin-left: 20rem;
+        margin-bottom: 0.1rem;
+        width: 85%;
+        transform: translateX(-10rem) rotate(2deg);
+    }
+
+    .welcome_info pre {
+        font-size: 0.7rem;
+    }
+
+    .welcome_img {
+        margin-left: 14rem;
+    }
+
+    .main_img {
+        display: none;
+    }
+
+    .receipt_card {
+        margin-right: 15rem;
+        margin-top: 0.1rem;
+        width: 95%;
+        display: flex;
+        transform: translateX(8rem) rotate(-2deg);
+    }
+
+    .note {
+        display: none;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap: 1em;
+        margin-left: 1.5rem;
+    }
+
+    .close-btn {
+        display: none;
+        background: none;
+        border: 0.1rem solid hsl(36, 22%, 86%);
+        border-radius: 6px;
+        font-size: 1.2rem;
+        cursor: pointer;
+        padding: 0.2rem 0.6rem;
+        color: hsl(33, 22%, 20%);
+    }
+
+    aside.open {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: hsl(40, 60%, 98%);
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 5px 0 20px rgba(0, 0, 0, 0.2);
+        overflow-y: auto;
+    }
+
+    /* إظهار العناصر المخفية بداخلها عند الفتح */
+    aside.open .menu-item {
+        display: block;
+    }
+
+    aside.open .weather {
+        display: flex;
+        margin-top: 8rem;
+        margin-left: 1rem;
+        width: 90%;
+        height: 20rem;
+    }
+
+    aside.open .footer {
+        display: block;
+        position: relative;
+        bottom: 0;
+        margin-bottom: 0.1rem;
+    }
+
+    /* تبديل أيقونة القائمة بأيقونة الإغلاق X عند الفتح */
+    aside.open .menu-icon {
+        display: none;
+    }
+
+    aside.open .close-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .weather img {
+        transform: translate(230px, -35px);
+    }
+
+    .circle {
+        transform: translateY(-50%);
+        height: 15px;
+        width: 15px;
+        padding-left: 1px;
+    }
+
+    .circle p {
+        color: white;
+        transform: translateX(-30%);
+        font-size: 12px;
+
+    }
+
+}

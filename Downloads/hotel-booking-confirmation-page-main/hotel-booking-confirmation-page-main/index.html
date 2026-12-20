@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Playpen+Sans+Arabic:wght@100..800&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Hotel booking confirmation page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <aside>
+    <div class="logo">
+      <img src="assets/images/logo.svg" alt="">
+      <a href="javascript:void(0)" class="menu-trigger">
+        <img src="assets/images/icon-menu.svg" alt="Menu" class="menu-icon">
+      </a>
+
+      <!-- زر الإغلاق X -->
+      <button type="button" class="close-btn" aria-label="Close menu">✕</button>
+
+    </div>
+
+    <div class="menu-item yourStay">
+      <a href="javascript:void(0)" tabindex="0">
+        <img src="assets/images/icon-bed.svg" alt="bed image">
+        <h3>Your stay </h3>
+        <div class="circle">
+          <p>1</p>
+        </div>
+      </a>
+
+    </div>
+    <div class="menu-item">
+      <a href="javascript:void(0)" tabindex="0">
+        <img src="assets/images/icon-house.svg" alt="the house ">
+        <h3>The house</h3>
+      </a>
+
+    </div>
+    <div class="menu-item">
+      <a href="javascript:void(0)" tabindex="0"><img src="assets/images/icon-pin.svg" alt=" Around town ">
+        <h3> Around town</h3>
+      </a>
+
+    </div>
+    <div class="menu-item">
+      <a href="javascript:void(0)" tabindex="0">
+        <img src="assets/images/icon-breakfast-outline.svg" alt="Breakfast ">
+        <h3>Breakfast</h3>
+      </a>
+
+    </div>
+    <div class="menu-item">
+      <a href="javascript:void(0)" tabindex="0"><img src="assets/images/icon-mail.svg" alt="Messages ">
+        <h3>Messages</h3>
+      </a>
+
+    </div>
+    <div class="weather">
+      <img src="assets/images/icon-weather.svg" alt="local weather">
+      <div class="info">
+        <p> TODAY IN CASSIS </p>
+        <span>27°</span>
+        <p>Sunny · light breeze</p>
+      </div>
+
+    </div>
+    <pre class="footer">
+  Est. 1987
+
+  Maison Soleil · 12 Rue des 
+  Oliviers · Cassis
+
+  © 2026 Maison Soleil
+    </pre>
+  </aside>
+  <main>
+    <header>
+      <div class="header">
+        <p>Booking · Confirmed</p>
+        <h1> Bienvenue, <span>Lucia.</span> </h1>
+      </div>
+      <nav>
+        <div class="Print_receipt">
+          <a href="javascript:void(0)" tabindex="0">
+            <p class="Print">
+              Print receipt
+            </p>
+
+          </a>
+
+          </p>
+
+        </div>
+        <div class="Add_calender">
+
+          <a href="javascript:void(0)" tabindex="0">
+            <p class="Add">
+              Add to calendar
+            </p>
+
+          </a>
+
+
+
+        </div>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="receipt_card">
+        <div class="receipt_header">
+          <div class="receipt_title">
+            <div class="receipt_type">Receipt</div>
+            <h2 class="receipt_title">
+              Your stay
+            </h2>
+          </div>
+          <div class="receipt_info">
+            <div class="receipt_no">
+              No MS-2026
+            </div>
+            <div class="receipt_code">
+              0421-AH
+            </div>
+          </div>
+
+        </div>
+        <div class="dates_container">
+          <div class="date_box">
+            <div class="date_label">
+              Check in
+            </div>
+            <div class="date_value">
+              25 Apr
+            </div>
+            <div class="date_time">
+              Saturday · 15:00
+            </div>
+          </div>
+
+          <div class="date_box">
+            <div class="date_label">
+              Check out
+            </div>
+            <div class="date_value">
+              29 Apr
+            </div>
+            <div class="date_time">
+              Wednesday · 11:00
+            </div>
+          </div>
+        </div>
+        <div class="bill_details">
+          <div class="bill_row">
+            <span class="item_name">Room · La Garrigue · 4 nights</span>
+            <span class="item_price">
+              € 620.00
+            </span>
+          </div>
+          <div class="bill_row">
+            <span class="item_name"> Breakfast · 2 guests</span>
+            <span class="item_price">
+              € 96.00
+            </span>
+          </div>
+          <div class="bill_row">
+            <span class="item_name"> Tourist tax</span>
+            <span class="item_price">
+              € 14.40
+            </span>
+          </div>
+        </div>
+        <div class="total_section">
+          <span class="total_paid">Total paid</span>
+          <span class="total_price">€ 730.40</span>
+        </div>
+        <div class="receipt_footer">
+          <div class="footer_text">
+            <span>Paid · Wise · GBP </span>
+          </div>
+          <div>
+            <img class="baracode" src="assets/images/icon-barcode.svg" alt="baracode">
+          </div>
+        </div>
+      </div>
+      <div class="main_img">
+        <img src="assets/images/illustration-sun.svg" alt="">
+      </div>
+      <div class="welcome_card">
+
+        <p class="welcome_header">
+          Welcome card
+        </p>
+        <div class="welcome_img">
+          <img src="assets/images/icon-sun.svg">
+        </div>
+        <div class="welcome_title">
+          <p> A note from your host, <br> <span>Margaux.</span></p>
+        </div>
+        <div class="welcome_info">
+          <pre>
+We're so glad you're coming. The shutters will be open,
+the lemonade cold, and the cat - Poivre - pretending 
+not to notice you.
+  
+          </pre>
+        </div>
+        <div class="welcome_footer">
+          <span>
+            Room
+          </span>
+          <p>
+            La Garrigue
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="note">
+      <img src="assets/images/icon-sparkle.svg" alt="qutation mark">
+      <a href="#">
+        <p>hover to fan</p>
+      </a>
+      <img src="assets/images/icon-sparkle.svg" alt="qutation mark">
+    </div>
+    <div class="cards">
+      <div class="card card1">
+        <div class="card_header">
+          <div class="card_logo">
+            <div class="card_img">
+              <img src="assets/images/icon-key.svg" alt="key_icon">
+            </div>
+            <p>Arrival</p>
+          </div>
+          <div class="card_number">
+            <p>01</p>
+          </div>
+        </div>
+        <div class="card_title">
+          <p>
+            Check-in from 15:00
+          </p>
+        </div>
+        <div class="card_subtitle">
+          <p>
+            Sat, 25 April
+          </p>
+        </div>
+        <div class="card_details">
+          <p>
+            Ring the brass bell by the blue door.
+            If we're at the market,
+            the key is in the terracotta pot by the olive tree.
+
+          </p>
+        </div>
+      </div>
+      <div class=" card card2">
+        <div class="card_header">
+          <div class="card_logo">
+            <div class="card_img">
+              <img src="assets/images/icon-wifi.svg" alt="key_icon">
+            </div>
+            <p>Wifi</p>
+          </div>
+          <div class="card_number">
+            <p>02</p>
+          </div>
+        </div>
+        <div class="card_title">
+          <p>
+            Le Soleil · Guest
+          </p>
+        </div>
+        <div class="card_subtitle">
+          <p>
+            Password below
+          </p>
+        </div>
+        <div class="card_details">
+          <div class="network">
+            <p class="title">Network</p>
+            <p class="info">Le Soleil · Guest</p>
+          </div>
+          <div class="password">
+            <p class="title">Password</p>
+            <div class="fun">
+              <p class="info">soleil-2026</p>
+              <div class="copy">
+                <p><a href=""> Copy</a></p>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class=" card card3">
+        <div class="card_header">
+          <div class="card_logo">
+            <div class="card_img">
+              <img src="assets/images/icon-breakfast.svg" alt="key_icon">
+            </div>
+            <p>Breakfast</p>
+          </div>
+          <div class="card_number">
+            <p>03</p>
+          </div>
+        </div>
+        <div class="card_title">
+          <p>
+            Served 8 - 10:30
+          </p>
+        </div>
+        <div class="card_subtitle">
+          <p>
+            On the terrace
+          </p>
+        </div>
+        <div class="card_details">
+          <p>
+            Fresh figs, Marseille honey, pain au levain, and
+            espresso. Gluten-free option? Leave a note the
+            night before.
+
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Guest info row ends -->
+
+  <!-- Main content ends -->
+
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+  <script>
+    const container = document.querySelector('.container');
+
+    // الضغط على Hover to fan يفرش البطاقتين فقط ولا يغلقهما
+    document.querySelector('.note a').addEventListener('click', function (e) {
+      e.preventDefault();
+      container.classList.add('swapped');
+    });
+
+    // الضغط على صورة الشمس هو الوحيد الذي يعيد ضم البطاقتين
+    document.querySelector('.main_img').addEventListener('click', function () {
+      container.classList.remove('swapped');
+    });
+    const aside = document.querySelector('aside');
+    const openBtn = document.querySelector('.menu-icon'); // أو .logo a حسب العنصر الذي تضغط عليه
+    const closeBtn = document.querySelector('.close-btn');
+
+    // فتح القائمة عند الضغط على الأيقونة
+    openBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      aside.classList.add('open');
+    });
+
+    // إغلاق القائمة عند الضغط على علامة X
+    closeBtn.addEventListener('click', function () {
+      aside.classList.remove('open');
+    });
+  </script>
+
+</body>
+
+</html>
