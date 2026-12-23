@@ -1,0 +1,259 @@
+ .prepration ul li {
+     padding-inline-start: 1.3rem;
+     color: hsl(30, 10%, 34%);
+ }
+
+ .prepration ul li span {
+     font-weight: 600;
+     color: hsl(30, 10%, 34%);
+ }
+
+ .ingredients h2,
+ h2 {
+     font-size: 2rem;
+     color: hsl(14, 45%, 36%);
+     font-family: Young Serif;
+     font-weight: 400;
+     margin-bottom: 0;
+ }
+
+ .ingredients ul li {
+     padding-inline-start: 1.3rem;
+     color: hsl(30, 10%, 34%);
+     line-height: 2.1rem;
+     font-size: 1rem;
+     font-family: Outfit;
+ }
+
+ .Instructions ol li span {
+     font-weight: 600;
+     color: hsl(30, 10%, 34%);
+ }
+
+ .Nutrition p {
+     font-size: 1rem;
+     font-family: Outfit;
+     color: hsl(30, 10%, 34%);
+ }
+
+ table {
+     width: 100%;
+     border-collapse: collapse;
+ }
+
+ tr {
+     border-bottom: 2px solid hsl(30, 18%, 87%);
+ }
+
+
+ tr:last-child {
+     border-bottom: none;
+ }
+
+ th {
+     padding: 1rem 2rem;
+     text-align: left;
+     color: hsl(30, 10%, 34%);
+     font-family: Outfit;
+     font-weight: 500;
+ }
+
+ @media (min-width : 1440px) {
+     body {
+         background-color: hsl(30, 54%, 90%);
+         display: flex;
+         justify-content: center;
+     }
+
+     .main-container {
+         background-color: hsl(0, 0%, 100%);
+         width: 50rem;
+         display: flex;
+         justify-content: center;
+         padding-top: 2rem;
+         padding-left: 2rem;
+         border-radius: 1rem;
+         margin: 5rem;
+         flex-direction: column;
+     }
+
+     img {
+         width: 48rem;
+         border-radius: 1rem;
+     }
+
+     .title h1 {
+         font-family: Young Serif;
+         font-weight: 400;
+         font-size: 3rem;
+         margin-bottom: 0.2rem;
+     }
+
+     .description p {
+         font-family: Outfit;
+         font-size: 1.2rem;
+         margin-right: 3rem;
+         color: hsl(30, 10%, 34%);
+     }
+
+     .prepration {
+         background-color: hsl(330, 100%, 98%);
+         border-radius: 1rem;
+         margin-right: 2rem;
+         padding-left: 2rem;
+         padding-top: 0.5rem;
+     }
+
+     .prepration p {
+         font-family: Outfit;
+         font-size: 1.5rem;
+         color: hsl(332, 51%, 32%);
+         font-weight: 600;
+     }
+
+     .prepration ul {
+         line-height: 3rem;
+         font-size: 1.4rem;
+         font-family: Outfit;
+     }
+
+     .ingredients {
+         margin-top: 0.5rem;
+         border-bottom: 2px solid hsl(30, 18%, 87%);
+         margin-right: 3rem;
+     }
+
+     .Instructions {
+         border-bottom: 2px solid hsl(30, 18%, 87%);
+         margin-right: 3rem;
+     }
+
+     .Instructions ol {
+         font-size: 1.15rem;
+         font-family: Outfit;
+         line-height: 2.3rem;
+         margin-right: 3rem;
+     }
+
+     .Instructions ol li::marker {
+         color: hsl(14, 45%, 36%);
+         font-weight: 600;
+     }
+
+     .Instructions ol li {
+         padding-inline-start: 1rem;
+         color: hsl(30, 10%, 34%);
+     }
+
+     .Nutrition {
+         padding-bottom: 2rem;
+     }
+
+     td {
+         padding-right: 7.5rem;
+         font-family: Outfit;
+         font-weight: 700;
+         color: hsl(14, 45%, 36%);
+     }
+
+
+ }
+
+ @media(1440px>width>=375px) {
+
+
+     .main-container {
+         background-color: hsl(0, 0%, 100%);
+         display: flex;
+         flex-direction: column;
+         width: 100%;
+     }
+
+     img {
+         display: block;
+         margin: 0;
+         width: 100%;
+     }
+
+     .title h1 {
+         font-family: Young Serif;
+         font-weight: 400;
+         font-size: 2.3rem;
+         margin-bottom: 0.2rem;
+         padding-left: 1rem;
+     }
+
+     .description p {
+         font-family: Outfit;
+         font-size: 1rem;
+         margin-right: 2rem;
+         color: hsl(30, 10%, 34%);
+         padding-left: 1rem;
+     }
+
+     .prepration {
+         background-color: hsl(330, 100%, 98%);
+         border-radius: 1rem;
+         margin: 1.5rem 1rem;
+         padding-left: 1rem;
+         padding-right: 1.5rem;
+         padding-top: 0.1rem;
+     }
+
+     .prepration p {
+         font-family: Outfit;
+         font-size: 1.3rem;
+         color: hsl(332, 51%, 32%);
+         font-weight: 600;
+     }
+
+     .prepration ul {
+         line-height: 2rem;
+         font-size: 1rem;
+         font-family: Outfit;
+
+     }
+
+     .ingredients {
+         border-bottom: 2px solid hsl(30, 18%, 87%);
+         margin-right: 1.5rem;
+         margin-left: 1.5rem;
+     }
+
+     .Instructions {
+         border-bottom: 2px solid hsl(30, 18%, 87%);
+         margin-left: 1.5rem;
+     }
+
+     .Instructions ol {
+         font-size: 1rem;
+         font-family: Outfit;
+         line-height: 1.5rem;
+         margin-right: 0.7rem;
+
+     }
+
+     .Instructions ol li::marker {
+         color: hsl(14, 45%, 36%);
+         font-weight: 600;
+     }
+
+     .Instructions ol li {
+         padding-inline-start: 1rem;
+         color: hsl(30, 10%, 34%);
+     }
+
+     .Nutrition {
+         padding-bottom: 2rem;
+         margin-left: 1.5rem;
+         margin-right: 2rem;
+     }
+
+     td {
+         padding-right: 3rem;
+         font-family: Outfit;
+         font-weight: 700;
+         color: hsl(14, 45%, 36%);
+     }
+
+ }
